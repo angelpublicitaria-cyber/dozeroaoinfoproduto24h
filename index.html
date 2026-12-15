@@ -18,10 +18,12 @@
 ></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Do Zero ao Infoproduto em 24h — Angel Gomes</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap');
-</style>
+<title>Do Zero ao Infoproduto em 24h · Para mães que empreendem · Angel Gomes</title>
+<meta name="description" content="Crie seu primeiro produto digital no tempo que sobra da sua rotina de mãe. Aulas curtas, com IA, por R$ 37.">
+<meta name="theme-color" content="#6E2332">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -41,503 +43,436 @@ src="https://www.facebook.com/tr?id=2504314880083245&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 <style>
 :root{
-  --red:#B5281C; --red-vivid:#D93025; --red-dark:#8B1A10;
-  --black:#0C0C0C; --black2:#161616;
-  --offwhite:#F7F4EF; --cream:#EDE8DF; --white:#FFFFFF;
-  --text:#1C1C1C; --muted:#666;
-  --green:#1a9e3f; --green-dark:#157a32;
-  --gold:#E0B43A;
+  --vinho:#6E2332;--vinho-esc:#561A27;--creme:#F7F3EC;--pessego:#F0DEC8;--champ:#D9BC8C;
+  --texto:#2A1A1E;--suave:#6B5A5E;--linha:#E6DACB;--branco:#FFFDF9;
 }
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;background:var(--offwhite);color:var(--text);overflow-x:hidden;max-width:100vw}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--creme);color:var(--texto);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:640px;margin:0 auto;padding:0 22px}
+section{padding:64px 0}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.2;color:var(--texto)}
+h1 em,h2 em{font-style:italic;font-weight:600;color:var(--vinho)}
+h2{font-size:1.9rem;margin-bottom:18px}
+p+p{margin-top:14px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--vinho);margin-bottom:16px}
+.eyebrow:before{content:"";width:32px;height:2px;background:currentColor}
+.btn{display:block;width:100%;text-align:center;background:var(--vinho);color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem;letter-spacing:.02em;padding:19px 22px;border-radius:14px;box-shadow:0 10px 24px -10px rgba(110,35,50,.55);transition:transform .15s,background .15s}
+.btn:hover{background:var(--vinho-esc)}
+.btn:active{transform:scale(.98)}
+.btn small{display:block;font-weight:500;font-size:.78rem;opacity:.85;margin-top:3px;letter-spacing:0}
+.micro{text-align:center;font-size:.82rem;color:var(--suave);margin-top:12px}
 
-/* URGENCY BAR */
-#urgency-bar{position:fixed;top:0;left:0;right:0;z-index:300;background:#F5C518;color:#0C0C0C;height:40px;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:700;letter-spacing:.4px;box-shadow:0 2px 8px rgba(0,0,0,.25);padding:0 12px;text-align:center}
+/* topo */
+.topbar{background:var(--vinho);color:var(--pessego);text-align:center;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:10px 14px}
+.topbar b{color:var(--champ)}
 
-/* NAV */
-nav{background:var(--black);padding:12px 20px;display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:200;border-bottom:2px solid var(--red)}
+/* hero */
+.hero{padding:40px 0 56px;background:linear-gradient(180deg,var(--branco) 0%,var(--creme) 100%)}
+.hero .pre{font-size:.92rem;font-weight:600;color:var(--vinho);margin-bottom:12px}
+.hero h1{font-size:2.35rem;margin-bottom:18px}
+.hero .sub{font-size:1.05rem;color:var(--suave);margin-bottom:28px}
+.hero-photo{position:relative;margin:0 auto 30px;max-width:340px}
+.hero-photo .arch{border-radius:200px 200px 22px 22px;overflow:hidden;border:6px solid var(--branco);box-shadow:0 24px 50px -24px rgba(42,26,30,.45);aspect-ratio:4/5;background:var(--pessego)}
+.hero-photo .arch img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.hero-photo .tag{position:absolute;left:-6px;bottom:26px;background:var(--branco);border-radius:12px;padding:10px 14px;box-shadow:0 12px 26px -12px rgba(42,26,30,.4);font-size:.78rem;line-height:1.35;max-width:200px}
+.hero-photo .tag b{display:block;font-family:'Playfair Display',serif;font-size:.98rem;color:var(--vinho)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+.chips span{background:var(--branco);border:1px solid var(--linha);border-radius:99px;padding:6px 12px;font-size:.78rem;font-weight:500;color:var(--suave)}
 
-/* SHARED */
-section{padding:60px 20px}
-.wrap{max-width:860px;margin:0 auto;width:100%}
-.label{display:block;font-size:10px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:10px}
-h2{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,4vw,2.5rem);font-weight:700;line-height:1.2;margin-bottom:18px}
-p{line-height:1.78;font-size:1rem;color:#555;margin-bottom:12px}
+/* dia */
+.dia{background:var(--branco)}
+.timeline{list-style:none;margin:28px 0 8px;position:relative}
+.timeline:before{content:"";position:absolute;left:31px;top:8px;bottom:8px;width:2px;background:var(--linha)}
+.timeline li{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:start;padding:10px 0;position:relative}
+.timeline .h{font-weight:700;font-size:.82rem;color:var(--vinho);background:var(--pessego);border-radius:10px;text-align:center;padding:6px 0;position:relative;z-index:1}
+.timeline .t{font-size:.98rem;padding-top:3px}
+.timeline li.alerta .h{background:var(--vinho);color:#fff}
+.timeline li.alerta .t{font-weight:600}
+.virada{margin-top:30px;background:var(--vinho);color:var(--pessego);border-radius:20px;padding:30px 26px}
+.virada p{font-family:'Playfair Display',serif;font-size:1.45rem;line-height:1.35;color:#fff}
+.virada p em{color:var(--champ)}
 
-/* BUTTONS */
-.btn,.btn-white{display:inline-block;background:var(--green);color:#fff;font-size:1rem;font-weight:700;padding:16px 40px;border-radius:6px;text-decoration:none;text-transform:uppercase;letter-spacing:1.5px;border:none;cursor:pointer;box-shadow:0 6px 28px rgba(26,158,63,.5);animation:btnPulse 1.8s ease-in-out infinite;max-width:100%}
-.btn:hover,.btn-white:hover{background:var(--green-dark);animation:none;transform:translateY(-2px);box-shadow:0 10px 36px rgba(26,158,63,.65)}
-@keyframes btnPulse{0%,100%{transform:scale(1);box-shadow:0 6px 28px rgba(26,158,63,.5)}50%{transform:scale(1.04);box-shadow:0 10px 40px rgba(26,158,63,.75)}}
-@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+/* produto digital */
+.ideias{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.ideia{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:18px 16px}
+.ideia .q{font-size:.74rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+.ideia .r{font-family:'Playfair Display',serif;font-weight:600;font-size:1.06rem;line-height:1.3;color:var(--vinho);margin-top:6px}
+.nota{font-size:.92rem;color:var(--suave);margin-top:18px}
 
-/* TOAST */
-#toast{position:fixed;bottom:20px;left:16px;z-index:9999;background:var(--black2);color:#fff;border-left:4px solid var(--red);border-radius:8px;padding:12px 18px;max-width:280px;font-size:.82rem;line-height:1.5;box-shadow:0 8px 32px rgba(0,0,0,.45);display:none;opacity:0;transition:opacity .4s}
-#toast .t-name{font-weight:700;color:#fff}
-#toast .t-sub{color:#aaa;font-size:.75rem;margin-top:2px}
-#toast .t-dot{display:inline-block;width:8px;height:8px;background:#4CAF50;border-radius:50%;margin-right:6px}
+/* angel */
+.angel{background:var(--pessego)}
+.angel-card{display:grid;gap:22px}
+.angel-card img{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:center 15%;border:5px solid var(--branco);box-shadow:0 14px 30px -16px rgba(42,26,30,.5)}
+.angel-card .ass{font-family:'Playfair Display',serif;font-style:italic;font-size:1.25rem;color:var(--vinho);margin-top:18px}
 
-/* ===== 1. HERO ===== */
-.hero{background:var(--black);color:#fff;padding:56px 20px 0;text-align:center;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(181,40,28,.28) 0%,transparent 70%);pointer-events:none}
-.hero-badge{display:inline-block;background:var(--red);color:#fff;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;padding:5px 18px;border-radius:2px;margin-bottom:24px}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,5vw,3.6rem);font-weight:900;line-height:1.13;max-width:820px;margin:0 auto 16px;animation:fadeUp .7s ease both}
-.hero h1 em{color:var(--red-vivid);font-style:italic}
-.hero-sub{font-size:clamp(.9rem,2.5vw,1.1rem);color:#bbb;max-width:540px;margin:0 auto 20px;line-height:1.7;animation:fadeUp .7s .12s ease both}
-.hero-img{max-width:560px;margin:0 auto 28px;position:relative;padding:0 12px}
-.hero-img img{width:100%;border-radius:12px 12px 0 0;display:block;filter:brightness(.92);max-height:480px;object-fit:cover;object-position:center 15%}
-.hero-img::after{content:'';position:absolute;bottom:0;left:0;right:0;height:120px;background:linear-gradient(transparent,var(--black));pointer-events:none}
-.hero-proof{font-size:.84rem;color:rgba(255,255,255,.5);max-width:480px;margin:0 auto 28px;animation:fadeUp .7s .18s ease both}
-.hero-cta{animation:fadeUp .7s .24s ease both;margin-bottom:52px;padding:0 16px}
-.hero-cta .btn{width:100%;max-width:420px}
+/* metodo */
+.passos{list-style:none;margin-top:26px;display:grid;gap:12px}
+.passos li{display:grid;grid-template-columns:44px 1fr;gap:14px;background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:16px}
+.passos .n{width:44px;height:44px;border-radius:50%;background:var(--vinho);color:var(--champ);font-family:'Playfair Display',serif;font-weight:700;font-size:1.2rem;display:grid;place-items:center}
+.passos b{display:block;font-size:1rem}
+.passos span{font-size:.92rem;color:var(--suave)}
+.pausa{margin-top:22px;border-left:3px solid var(--champ);padding:4px 0 4px 16px;font-size:.98rem}
 
-/* PROOF STRIP */
-.proof-strip{background:var(--red);padding:12px 20px;text-align:center}
-.proof-strip p{color:#fff;font-size:.88rem;font-weight:500;margin:0;letter-spacing:.3px}
-.proof-strip strong{font-weight:700}
+.aula{background:var(--pessego)}
+.video{margin-top:24px;border-radius:22px;overflow:hidden;border:5px solid var(--branco);box-shadow:0 22px 44px -22px rgba(42,26,30,.55);max-width:420px;margin-left:auto;margin-right:auto;background:#000}
+.video video{display:block;width:100%;height:auto}
 
-/* ===== 2. O QUE VOCÊ VAI RECEBER ===== */
-.receive{background:var(--offwhite)}
-.receive .wrap{text-align:center}
-.receive-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:32px;text-align:left}
-.receive-card{background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:12px;padding:24px 22px;box-shadow:0 2px 14px rgba(0,0,0,.04)}
-.receive-card .ic{font-size:1.5rem;margin-bottom:10px;display:block}
-.receive-card h3{font-family:'Playfair Display',serif;font-size:1.12rem;font-weight:700;color:var(--text);margin-bottom:6px}
-.receive-card p{font-size:.9rem;color:#666;margin:0}
-.curric{list-style:none;max-width:580px;margin:30px auto 0;text-align:left;background:var(--black);border-radius:14px;padding:28px 26px}
-.curric .ct{color:#fff;font-family:'Playfair Display',serif;font-size:1.05rem;margin-bottom:16px;text-align:center}
-.curric li{display:flex;gap:14px;align-items:flex-start;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.07)}
-.curric li:last-child{border-bottom:none}
-.curric .n{width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.curric .tx{color:#ccc;font-size:.9rem;line-height:1.5}
-.curric .tx b{color:#fff;font-weight:700}
-@media(max-width:640px){.receive-grid{grid-template-columns:1fr}}
+/* recebe */
+.recebe{background:var(--branco)}
+.itens{display:grid;gap:12px;margin-top:24px}
+.item{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.item i{font-style:normal;width:40px;height:40px;border-radius:12px;background:var(--pessego);display:grid;place-items:center;font-size:1.15rem}
+.item b{display:block}
+.item span{font-size:.92rem;color:var(--suave)}
 
-/* ===== 3. POR QUE ESCOLHER ===== */
-.why{background:var(--cream)}
-.why .wrap{text-align:center}
-.benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px;text-align:left}
-.benefit{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
-.benefit::before{content:'✓';color:#fff;background:var(--red);width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;flex-shrink:0}
-.benefit span{font-size:.92rem;color:var(--text);line-height:1.5;font-weight:500}
-@media(max-width:640px){.benefits{grid-template-columns:1fr}}
+/* carrossel */
+.carousel{position:relative;margin-top:28px}
+.carousel-track-wrap{overflow:hidden;border-radius:18px}
+.carousel-track{display:flex;transition:transform .45s ease}
+.carousel-slide{min-width:100%;padding:0 4px;display:flex;align-items:center;justify-content:center}
+.carousel-slide img{border-radius:14px;box-shadow:0 10px 26px -14px rgba(42,26,30,.45);max-height:520px;width:auto;margin:0 auto}
+.example-doc{margin:0}
+.example-doc figcaption{text-align:center;margin-top:12px}
+.ex-tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--vinho);background:var(--pessego);border-radius:99px;padding:4px 10px}
+.ex-title{display:block;font-family:'Playfair Display',serif;font-weight:600;margin-top:6px}
+.carousel-dots{display:flex;gap:8px;justify-content:center;margin-top:16px}
+.carousel-dot{width:8px;height:8px;border-radius:50%;background:var(--linha);cursor:pointer}
+.carousel-dot.active{background:var(--vinho);width:22px;border-radius:99px}
+.carousel-btn{display:none}
 
-/* ===== 4. BÔNUS ===== */
-.bonus-sec{background:var(--black)}
-.bonus-sec h2{color:#fff}
-.bonus-sec .wrap{text-align:center}
-.bonus-sec .label{color:var(--gold)}
-.bonus-sec>.wrap>p{color:#aaa}
-.bonus-grid{display:flex;flex-direction:column;gap:12px;max-width:600px;margin:30px auto 0;text-align:left}
-.bonus-card{display:flex;gap:16px;align-items:center;background:var(--black2);border:1px solid rgba(224,180,58,.25);border-radius:12px;padding:18px 20px}
-.bonus-card .bic{font-size:1.6rem;flex-shrink:0}
-.bonus-card .bbody{flex:1}
-.bonus-card h3{color:#fff;font-size:1rem;font-weight:700;margin-bottom:2px}
-.bonus-card p{color:#999;font-size:.84rem;margin:0;line-height:1.5}
-.bonus-card .bval{color:var(--gold);font-weight:700;font-size:.86rem;white-space:nowrap;flex-shrink:0}
-.bonus-total{margin-top:22px;color:#fff;font-size:1rem}
-.bonus-total b{color:var(--gold);font-family:'Playfair Display',serif;font-size:1.3rem}
-.bonus-cta{margin-top:26px}
-.bonus-cta .btn{width:100%;max-width:380px}
+/* bonus */
+.bonus{background:var(--vinho);color:var(--pessego)}
+.bonus h2{color:#fff}
+.bonus h2 em{color:var(--champ)}
+.bonus .eyebrow{color:var(--champ)}
+.blist{display:grid;gap:10px;margin-top:24px}
+.b{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(217,188,140,.28);border-radius:14px;padding:15px 16px}
+.b strong{display:block;color:#fff;font-size:.98rem}
+.b span{font-size:.86rem;opacity:.85}
+.b .v{font-size:.8rem;font-weight:600;color:var(--champ);text-decoration:line-through;white-space:nowrap}
 
-/* ===== 5. OFERTA + TIMER ===== */
-.price-sec{background:var(--offwhite);text-align:center;padding:60px 16px}
-.timer-wrap{margin:0 auto 26px;max-width:340px}
-.timer-label{font-size:.78rem;color:var(--red-vivid);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px;text-align:center}
-.timer{display:flex;justify-content:center;gap:8px;align-items:center}
-.timer .unit{background:var(--black);border-radius:10px;padding:12px 0;min-width:84px;text-align:center}
-.timer .num{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:900;color:#fff;line-height:1;display:block}
-.timer .ulab{font-size:.6rem;color:#999;text-transform:uppercase;letter-spacing:1.5px;margin-top:4px;display:block}
-.timer .colon{font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--red-vivid);font-weight:900}
-.price-box{background:var(--black);border-radius:14px;padding:44px 24px;max-width:520px;margin:0 auto;position:relative;overflow:hidden}
-.price-box::before{content:'';position:absolute;inset:0;background:radial-gradient(circle 400px at 50% -40px,rgba(181,40,28,.32) 0%,transparent 70%)}
-.price-box>*{position:relative;z-index:1}
-.price-was{font-size:.88rem;color:#666;text-decoration:line-through;margin-bottom:4px}
-.price-launch{font-size:.75rem;color:var(--red-vivid);font-weight:700;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px}
-.price-main{font-family:'Playfair Display',serif;font-size:4rem;font-weight:900;color:#fff;line-height:1}
-.price-main sup{font-size:1.4rem;vertical-align:super}
-.price-note{font-size:.8rem;color:#888;margin:8px 0 28px}
-.price-includes{list-style:none;text-align:left;margin:0 auto 28px;max-width:340px}
-.price-includes li{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:.86rem;color:#ccc;display:flex;gap:10px;align-items:flex-start}
-.price-includes li::before{content:'✓';color:var(--red-vivid);font-weight:700;flex-shrink:0}
-.price-includes .bonus-li{color:#f0c080}
-.price-includes .bonus-li::before{content:'🎁';flex-shrink:0}
-.price-sec .btn{width:100%;max-width:380px}
-.urgency{font-size:.78rem;color:#777;margin-top:12px}
+/* depoimentos */
+.depo{background:var(--creme)}
+.depo .carousel-slide img{max-height:none;width:100%;background:#fff}
 
-/* ===== CAROUSEL (sec 6 + 7) ===== */
-.carousel{position:relative;margin-top:36px;max-width:600px;margin-left:auto;margin-right:auto}
-.carousel-track-wrap{overflow:hidden;border-radius:14px;width:100%}
-.carousel-track{display:flex;width:100%;transition:transform .4s cubic-bezier(.4,0,.2,1);will-change:transform}
-.carousel-slide{flex:0 0 100%;min-width:0}
-.carousel-slide img{width:100%;display:block;border-radius:14px;object-fit:contain;max-height:500px;background:#f0f0f0}
-.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.55);color:#fff;border:none;border-radius:50%;width:40px;height:40px;font-size:1.1rem;cursor:pointer;z-index:10;display:flex;align-items:center;justify-content:center;transition:background .2s}
-.carousel-btn:hover{background:rgba(181,40,28,.85)}
-.carousel-prev{left:-20px}
-.carousel-next{right:-20px}
-@media(max-width:680px){.carousel-prev{left:6px}.carousel-next{right:6px}}
-.carousel-dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
-.carousel-dot{width:10px;height:10px;border-radius:50%;background:rgba(0,0,0,.2);cursor:pointer;transition:background .2s}
-.carousel-dot.active{background:var(--red)}
+/* oferta */
+.oferta{background:var(--branco)}
+.box{border:2px solid var(--vinho);border-radius:24px;padding:30px 24px;background:var(--creme);text-align:center;position:relative}
+.box .selo{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--vinho);color:var(--champ);font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:6px 14px;border-radius:99px;white-space:nowrap}
+.box h3{font-size:1.35rem;margin-top:8px}
+.preco{font-family:'Playfair Display',serif;font-weight:700;color:var(--vinho);font-size:4.4rem;line-height:1;margin:18px 0 4px}
+.preco sup{font-size:1.4rem;vertical-align:top;position:relative;top:14px;margin-right:4px}
+.box .pg{font-size:.88rem;color:var(--suave);margin-bottom:22px}
+.inclui{list-style:none;text-align:left;margin:0 0 24px;display:grid;gap:9px}
+.inclui li{padding-left:28px;position:relative;font-size:.95rem}
+.inclui li:before{content:"✓";position:absolute;left:0;top:0;color:var(--vinho);font-weight:700}
+.inclui li.bn:after{content:"bônus";margin-left:8px;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--vinho);background:var(--pessego);padding:2px 7px;border-radius:99px;vertical-align:2px}
+.pizza{margin-top:20px;font-size:.92rem;color:var(--suave);text-align:center}
 
-/* 6. EXAMPLES (previews reais do material) */
-.examples{background:var(--cream)}
-.examples h2{text-align:center}
-.example-doc{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px;padding:6px 4px 2px}
-.example-doc img{width:100%;max-width:300px;border-radius:8px;border:1px solid rgba(0,0,0,.1);box-shadow:0 16px 44px rgba(12,12,12,.22);display:block;background:#fff}
-.example-doc figcaption{display:flex;flex-direction:column;align-items:center;gap:7px}
-.ex-tag{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#fff;background:var(--red);padding:4px 14px;border-radius:20px}
-.ex-tag-gold{background:var(--gold);color:var(--black)}
-.ex-title{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--text)}
+/* garantia */
+.garantia{background:var(--pessego);text-align:center}
+.selo-img{width:150px;margin:0 auto 22px;filter:drop-shadow(0 14px 22px rgba(42,26,30,.35))}
+.selo7{width:132px;height:132px;margin:0 auto 22px;border-radius:50%;background:var(--vinho);color:var(--champ);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 6px var(--pessego),0 0 0 8px var(--champ),0 16px 30px -14px rgba(42,26,30,.5)}
+.selo7 b{font-family:'Playfair Display',serif;font-size:3.2rem;line-height:.95;color:#fff}
+.selo7 span{font-size:.66rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.audio{margin:24px 0 0;text-align:center}
+.audio img{margin:12px auto 0;border-radius:16px;box-shadow:0 12px 28px -16px rgba(42,26,30,.45);width:100%;max-width:480px}
+.maisdepo{margin-top:30px;font-family:'Playfair Display',serif;font-style:italic;font-size:1.2rem;color:var(--vinho);text-align:center}
+.garantia blockquote{font-family:'Playfair Display',serif;font-style:italic;font-size:1.2rem;color:var(--vinho);margin-top:18px}
 
-/* 7. TESTIMONIALS */
-.testimonials{background:var(--white)}
-.testimonials h2{text-align:center}
-
-/* ===== 8. GARANTIA ===== */
-.guarantee{background:var(--white);text-align:center;padding:60px 20px}
-.guarantee-box{border:2px dashed var(--red);border-radius:14px;padding:40px 24px;max-width:600px;margin:0 auto}
-.guarantee-box .icon{margin-bottom:16px}
-.guarantee-box .icon img{width:80px;height:80px;object-fit:contain}
-.guarantee-box h2{font-size:clamp(1.3rem,3vw,1.9rem);margin-bottom:12px}
-.guarantee-box p{max-width:480px;margin:0 auto}
-.guarantee-box blockquote{font-style:italic;color:var(--muted);margin-top:18px;font-size:.92rem}
-
-/* ===== 9. FAQ ===== */
-.faq{background:var(--offwhite);padding:60px 20px}
-.faq .wrap{text-align:center}
-.faq-list{margin-top:36px;display:flex;flex-direction:column;gap:12px;text-align:left}
-details{background:var(--white);border-radius:8px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06)}
-summary{font-weight:600;font-size:.95rem;padding:18px 20px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;color:var(--text)}
+/* faq */
+details{background:var(--branco);border:1px solid var(--linha);border-radius:14px;margin-top:10px}
+summary{cursor:pointer;list-style:none;font-weight:600;padding:18px 48px 18px 18px;position:relative;font-size:.98rem}
 summary::-webkit-details-marker{display:none}
-summary::after{content:'+';font-size:1.3rem;color:var(--red);flex-shrink:0;margin-left:12px}
-details[open] summary::after{content:'−'}
-details>p{padding:0 20px 18px;margin:0;font-size:.92rem;color:var(--muted)}
-.faq-cta{margin-top:34px}
-.faq-cta .btn{width:100%;max-width:380px}
+summary:after{content:"+";position:absolute;right:18px;top:13px;font-size:1.5rem;color:var(--vinho);font-weight:500}
+details[open] summary:after{content:"–"}
+details p{padding:0 18px 18px;font-size:.94rem;color:var(--suave)}
 
-/* ===== 10. FOOTER ===== */
-footer{background:var(--black);color:#555;text-align:center;padding:32px 20px;font-size:.8rem;line-height:1.7}
-.footer-author{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
-.footer-author img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--red);opacity:.85}
-.footer-author span{color:#aaa;font-size:.86rem;text-align:left;line-height:1.5}
+/* final */
+.final{background:var(--vinho);color:var(--pessego);text-align:center}
+.final h2{color:#fff}
+.final h2 em{color:var(--champ)}
+.final .btn{background:var(--champ);color:var(--texto)}
+.final .micro{color:var(--pessego)}
+
+footer{background:var(--texto);color:#BFAFA9;text-align:center;font-size:.8rem;padding:30px 22px 110px}
+footer b{color:#fff;font-weight:600}
+
+/* barra fixa */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,253,249,.96);backdrop-filter:blur(8px);border-top:1px solid var(--linha);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:12px;align-items:center;transform:translateY(110%);transition:transform .3s}
+.sticky.on{transform:none}
+.sticky .pr{font-size:.78rem;line-height:1.25;color:var(--suave);white-space:nowrap}
+.sticky .pr b{display:block;font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--vinho)}
+.sticky .btn{padding:14px 16px;font-size:.95rem}
+
+@media(min-width:760px){
+  body{font-size:18px}
+  .hero h1{font-size:3rem}
+  h2{font-size:2.3rem}
+  .angel-card{grid-template-columns:170px 1fr;align-items:start}
+  .angel-card img{width:170px;height:170px}
+  .carousel-btn{display:grid;place-items:center;position:absolute;top:45%;width:40px;height:40px;border-radius:50%;border:1px solid var(--linha);background:var(--branco);color:var(--vinho);font-size:1.1rem;cursor:pointer}
+  .carousel-prev{left:-54px}.carousel-next{right:-54px}
+  .sticky{display:none}
+}
 </style>
 </head>
 <body>
 
-<!-- NAV -->
-<nav>
-  <span style="font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:#fff;letter-spacing:3px;text-transform:uppercase;">DO ZERO AO <span style="color:var(--red);">INFOPRODUTO</span></span>
-</nav>
+<div class="topbar">Para mães que empreendem · <b>acesso imediato por R$ 37</b></div>
 
-<!-- ===================== 1ª SEÇÃO — TÍTULO, SUBTÍTULO, FOTO, BOTÃO ===================== -->
+<!-- HERO -->
 <section class="hero">
   <div class="wrap">
-    <span class="hero-badge">✦ Para Mulheres Empreendedoras</span>
-    <h1>Crie e venda seu<br>primeiro infoproduto<br><em>em menos de 24 horas.</em></h1>
-    <p class="hero-sub">Mesmo que nunca tenha criado nada antes. Sem equipe, sem designer, sem ferramentas caras.</p>
-    <div class="hero-img">
-      <img src="img/hero.webp" width="535" height="639" fetchpriority="high" decoding="async" alt="Angel Gomes">
+    <p class="pre">Pra mãe que já empreende e sente que chegou no limite das próprias horas</p>
+    <h1>Crie seu primeiro produto digital <em>no tempo que sobra da sua rotina de mãe.</em></h1>
+    <p class="sub">Um método em aulas curtas que você faz em 24 horas, mas não precisa ser de uma vez: dá pra usar o turno da escola, a hora da soneca ou a noite, depois que as crianças dormem.</p>
+    <div class="hero-photo">
+      <div class="arch"><img src="img/angel.webp" width="620" height="716" fetchpriority="high" decoding="async" alt="Angel Gomes, mentora de mães empreendedoras"></div>
+      <div class="tag"><b>Angel Gomes</b>Mãe de gêmeos, escritora e mentora de mães que empreendem</div>
     </div>
-    <p class="hero-proof">🔥 Método testado · Acesso imediato · Garantia de 7 dias</p>
-    <div class="hero-cta">
-      <a href="https://pay.hotmart.com/K108356832D?checkoutMode=10" class="btn">Garantir meu acesso agora →</a>
-      <p style="color:#777;font-size:.82rem;margin-top:12px;">R$ 37 · Pagamento único · Acesso vitalício</p>
-    </div>
+    <a href="https://pay.hotmart.com/K108356832D?checkoutMode=10" class="btn">Quero criar o meu produto<small>R$ 37 · pagamento único · acesso vitalício</small></a>
+    <div class="chips"><span>Aulas curtas</span><span>Assiste pelo celular</span><span>Com IA</span><span>Garantia de 7 dias</span></div>
   </div>
 </section>
 
-<!-- PROOF STRIP -->
-<div class="proof-strip">
-  <p>🔥 <strong>Oferta de lançamento:</strong> método completo + 5 bônus por uma condição especial — pagamento único</p>
-</div>
-
-<!-- ===================== 2ª SEÇÃO — O QUE VOCÊ VAI RECEBER ===================== -->
-<section class="receive">
+<!-- UM DIA COMUM -->
+<section class="dia" id="dia">
   <div class="wrap">
-    <span class="label">O que você vai receber</span>
-    <h2>Tudo o que você precisa pra sair do zero — em um só lugar.</h2>
-    <p style="max-width:580px;margin:0 auto;">Conteúdo direto ao ponto, feito pra você aplicar enquanto assiste. Nada de teoria sem fim.</p>
-    <div class="receive-grid">
-      <div class="receive-card">
-        <span class="ic">🎥</span>
-        <h3>Método completo</h3>
-        <p>10 aulas curtas e objetivas que te levam pela mão do zero até o produto no ar.</p>
-      </div>
-      <div class="receive-card">
-        <span class="ic">📄</span>
-        <h3>PDFs de apoio</h3>
-        <p>Materiais para baixar e acompanhar cada etapa sem precisar voltar nas aulas.</p>
-      </div>
-      <div class="receive-card">
-        <span class="ic">🤖</span>
-        <h3>Prompts de IA prontos</h3>
-        <p>Os comandos exatos pra usar a inteligência artificial em cada fase da criação.</p>
-      </div>
-      <div class="receive-card">
-        <span class="ic">⚡</span>
-        <h3>Passo a passo das 24h</h3>
-        <p>Um roteiro linear, sem enrolação, pra você executar dentro do tempo que tem.</p>
-      </div>
-    </div>
-
-    <ul class="curric">
-      <li class="ct">O caminho que você vai percorrer dentro do método:</li>
-      <li><span class="n">1</span><span class="tx"><b>Escolhe a ideia</b> — garimpa a ideia certa pro seu perfil e público, sem travar.</span></li>
-      <li><span class="n">2</span><span class="tx"><b>Valida com IA</b> — confirma se a ideia tem demanda antes de criar qualquer coisa.</span></li>
-      <li><span class="n">3</span><span class="tx"><b>Estrutura o conteúdo</b> — tópicos, formato e entrega organizados e fáceis de criar.</span></li>
-      <li><span class="n">4</span><span class="tx"><b>Cria a oferta</b> — aprende a comunicar o valor do que criou de forma irresistível.</span></li>
-      <li><span class="n">5</span><span class="tx"><b>Cadastra o produto na Kiwify e cria a página de vendas</b> — coloca tudo no ar pra validar antes de finalizar.</span></li>
-      <li><span class="n">6</span><span class="tx"><b>Termina e lança</b> — produto real, oferta pronta, primeira venda possível ainda hoje.</span></li>
+    <span class="eyebrow">Talvez o seu dia seja assim</span>
+    <h2>Você não está desorganizada, <em>você está no limite das suas horas.</em></h2>
+    <ul class="timeline">
+      <li><span class="h">7h</span><span class="t">Café, casa pra arrumar e as crianças acordando.</span></li>
+      <li><span class="h">9h</span><span class="t">Mensagem de cliente pra responder com filho no colo.</span></li>
+      <li><span class="h">11h30</span><span class="t">Almoço, uniforme, lancheira e a correria pra escola.</span></li>
+      <li><span class="h">13h</span><span class="t">O seu turno livre: agenda cheia de clientes, uma atrás da outra.</span></li>
+      <li><span class="h">17h30</span><span class="t">Busca na escola, banho, jantar e tarefa.</span></li>
+      <li><span class="h">21h</span><span class="t">As crianças dormem e você, finalmente, consegue pensar no negócio.</span></li>
+      <li class="alerta"><span class="h">E aí?</span><span class="t">O dinheiro só entra quando você está presente, e não existe mais hora na sua agenda pra crescer.</span></li>
     </ul>
-  </div>
-</section>
-
-<!-- ===================== 3ª SEÇÃO — POR QUE ESCOLHER ===================== -->
-<section class="why">
-  <div class="wrap">
-    <span class="label">Por que escolher</span>
-    <h2>Por que esse método funciona pra quem está começando.</h2>
-    <p style="max-width:580px;margin:0 auto;">Foi pensado pra mulher real, com pouco tempo e nenhuma experiência técnica. Veja o que você ganha:</p>
-    <div class="benefits">
-      <div class="benefit"><span>Sai do zero ao produto no ar em menos de 24 horas.</span></div>
-      <div class="benefit"><span>Não precisa de equipe, designer nem ferramentas caras.</span></div>
-      <div class="benefit"><span>Valida a ideia com IA antes de gastar tempo criando.</span></div>
-      <div class="benefit"><span>Acesso imediato e vitalício — assiste no seu ritmo.</span></div>
-      <div class="benefit"><span>Funciona com qualquer conhecimento que você já tem.</span></div>
-      <div class="benefit"><span>Se paga já na primeira venda do seu produto.</span></div>
+    <div class="virada">
+      <p>Você não precisa de mais horas no dia, <em>precisa de algo que continue vendendo nas horas em que você não pode estar presente.</em></p>
     </div>
   </div>
 </section>
 
-<!-- ===================== 4ª SEÇÃO — BÔNUS ===================== -->
-<section class="bonus-sec">
+<!-- TRECHO DA AULA -->
+<section class="aula">
   <div class="wrap">
-    <span class="label">Bônus exclusivos</span>
-    <h2>Você ainda leva estes bônus junto.</h2>
-    <p>Ferramentas práticas pra acelerar ainda mais o seu resultado.</p>
-    <div class="bonus-grid">
-      <div class="bonus-card">
-        <span class="bic">✅</span>
-        <div class="bbody"><h3>Checklist das 24 Horas</h3><p>O passo a passo enxuto pra você executar tudo dentro do prazo.</p></div>
-        <span class="bval">R$ 47</span>
-      </div>
-      <div class="bonus-card">
-        <span class="bic">✍️</span>
-        <div class="bbody"><h3>Banco de Títulos que Vendem</h3><p>Modelos prontos pra nomear seu produto e suas chamadas.</p></div>
-        <span class="bval">R$ 37</span>
-      </div>
-      <div class="bonus-card">
-        <span class="bic">🧮</span>
-        <div class="bbody"><h3>Calculadora de Precificação</h3><p>Descubra o preço ideal do seu produto sem chutar.</p></div>
-        <span class="bval">R$ 57</span>
-      </div>
-      <div class="bonus-card">
-        <span class="bic">📲</span>
-        <div class="bbody"><h3>Script do Primeiro Lançamento</h3><p>O roteiro de Stories pra fazer sua primeira venda no Instagram.</p></div>
-        <span class="bval">R$ 47</span>
-      </div>
-      <div class="bonus-card">
-        <span class="bic">💡</span>
-        <div class="bbody"><h3>1001 Ideias de Infoprodutos por Nicho</h3><p>Inspiração sob medida pra você nunca ficar sem ideia.</p></div>
-        <span class="bval">R$ 59</span>
-      </div>
+    <span class="eyebrow">Assista antes de continuar</span>
+    <h2>Talvez esse produto <em>já esteja dentro de você.</em></h2>
+    <p>Em menos de um minuto, com trechos das próprias aulas, você vê como as coisas simples que você já sabe viram um produto, com a IA fazendo a parte pesada. As aulas são todas assim: curtas, diretas e com exemplo da vida real.</p>
+    <div class="video"><video controls playsinline preload="metadata" poster="img/aula-poster.jpg" width="720" height="900"><source src="img/aula-trecho.mp4" type="video/mp4"></video></div>
+    <p class="micro"><i>Trechos das aulas pra você conhecer o curso</i> · toque para assistir com som</p>
+  </div>
+</section>
+
+<!-- O QUE É PRODUTO DIGITAL -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">O que é um produto digital</span>
+    <h2>É o que você já sabe, <em>organizado pra vender pela internet.</em></h2>
+    <p>Um e-book, um guia, um cardápio, um passo a passo. Você cria uma vez e ele fica disponível pra quem precisa, enquanto você atende as suas clientes, busca as crianças na escola ou está à mesa com a sua família.</p>
+    <div class="ideias">
+      <div class="ideia"><span class="q">Se você é confeiteira</span><p class="r">Receitas que mais vendem, com custo e preço</p></div>
+      <div class="ideia"><span class="q">Se você é nutricionista</span><p class="r">Cardápio da semana para famílias corridas</p></div>
+      <div class="ideia"><span class="q">Se você é manicure</span><p class="r">Guia de cuidados com as unhas em casa</p></div>
+      <div class="ideia"><span class="q">Se você é professora</span><p class="r">Atividades prontas para fazer com as crianças</p></div>
     </div>
-    <p class="bonus-total">Valor real dos bônus: <b>R$ 247</b> — seus, sem custo nenhum.</p>
-    <div class="bonus-cta">
-      <a href="https://pay.hotmart.com/K108356832D?checkoutMode=10" class="btn">Quero tudo isso agora →</a>
+    <p class="nota">Esses são só exemplos. O método funciona com o seu serviço, a sua profissão ou a sua experiência de vida, e se você ainda não sabe o que criar, a primeira aula é justamente sobre isso.</p>
+  </div>
+</section>
+
+<!-- ANGEL -->
+<section class="angel">
+  <div class="wrap">
+    <div class="angel-card">
+      <img src="img/angel.webp" width="620" height="716" loading="lazy" decoding="async" alt="Angel Gomes">
+      <div>
+        <span class="eyebrow">Quem vai te guiar</span>
+        <h2>Eu sou a Angel, <em>e vivo essa mesma rotina.</em></h2>
+        <p>Sou mãe de gêmeos, escritora e trabalho com marketing desde 2013. Sei o que é trabalhar nas brechas do dia, responder cliente com filho no colo e sentir que o negócio só anda quando eu estou presente.</p>
+        <p>Por isso criei esse método do jeito que eu precisaria: curto, direto, com a inteligência artificial fazendo a parte pesada, pensado pra caber nas horas que você tem, sem prometer milagre e sem enrolação.</p>
+        <p class="ass">Angel Gomes</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== 5ª SEÇÃO — OFERTA + TEMPORIZADOR (15 MIN) ===================== -->
-<section class="price-sec" id="oferta">
+<!-- MÉTODO -->
+<section>
   <div class="wrap">
-    <span class="label">A oferta</span>
-    <h2>Tudo isso por um único pagamento.</h2>
-
-    <div class="price-box">
-      <p class="price-launch">Acesso completo ao curso + todos os bônus</p>
-      
-      <div class="price-main"><sup>R$</sup>37</div>
-      <p class="price-note">pagamento único · acesso imediato e vitalício</p>
-      <ul class="price-includes">
-        <li>Método completo — 10 aulas curtas + PDFs de apoio</li>
-        <li>Prompts de IA para cada etapa</li>
-        <li class="bonus-li">Checklist das 24 Horas</li>
-        <li class="bonus-li">Banco de Títulos que Vendem</li>
-        <li class="bonus-li">Calculadora de Precificação</li>
-        <li class="bonus-li">Script do Primeiro Lançamento (Instagram)</li>
-        <li class="bonus-li">1001 Ideias de Infoprodutos por Nicho</li>
-      </ul>
-      <a href="https://pay.hotmart.com/K108356832D?checkoutMode=10" class="btn">Quero meu acesso agora</a>
-      <p class="urgency">🔒 Pagamento 100% seguro · Garantia incondicional de 7 dias</p>
-    </div>
-    <p style="text-align:center;margin-top:24px;font-size:.85rem;color:var(--muted)">Poderia custar muito mais. Mas o propósito é colocar na sua mão uma ferramenta que se paga na primeira venda.</p>
+    <span class="eyebrow">O caminho dentro do método</span>
+    <h2>Seis passos, <em>do zero ao produto no ar.</em></h2>
+    <ol class="passos">
+      <li><span class="n">1</span><div><b>Escolhe a ideia</b><span>Descobre o produto certo pro que você já sabe e pra quem você já atende.</span></div></li>
+      <li><span class="n">2</span><div><b>Valida com IA</b><span>Confirma se a ideia tem procura antes de gastar o seu tempo criando.</span></div></li>
+      <li><span class="n">3</span><div><b>Estrutura o conteúdo</b><span>Tópicos, formato e entrega organizados, fáceis de criar.</span></div></li>
+      <li><span class="n">4</span><div><b>Cria a oferta</b><span>Aprende a mostrar o valor do que você criou de um jeito que a cliente entenda.</span></div></li>
+      <li><span class="n">5</span><div><b>Coloca no ar</b><span>Cadastra o produto na plataforma e cria a página de vendas.</span></div></li>
+      <li><span class="n">6</span><div><b>Termina e lança</b><span>Produto real, oferta pronta e tudo no ar pra começar a vender.</span></div></li>
+    </ol>
+    <p class="pausa">Parou no meio porque o filho acordou? Tudo bem. Você retoma de onde parou, no próximo intervalo, com o Checklist das 24 Horas mostrando o próximo passo.</p>
   </div>
 </section>
 
-<!-- ===================== 6ª SEÇÃO — EXEMPLOS DO MATERIAL (CARROSSEL) ===================== -->
-<section class="examples">
+<!-- O QUE RECEBE -->
+<section class="recebe">
   <div class="wrap">
-    <span class="label" style="text-align:center;display:block;">Por dentro do material</span>
-    <h2>Veja exemplos do que você vai receber.</h2>
-    <p style="max-width:560px;margin:0 auto;text-align:center;">Materiais prontos e diretos ao ponto — é só preencher e aplicar.</p>
+    <span class="eyebrow">O que você recebe</span>
+    <h2>Tudo pronto pra você <em>só aplicar.</em></h2>
+    <div class="itens">
+      <div class="item"><i>🎥</i><div><b>Método completo em 10 aulas curtas</b><span>Cabem no intervalo da escola e te levam do zero ao produto no ar.</span></div></div>
+      <div class="item"><i>🤖</i><div><b>Prompts de IA prontos</b><span>Os comandos exatos pra inteligência artificial fazer a parte pesada em cada etapa.</span></div></div>
+      <div class="item"><i>📄</i><div><b>PDFs de apoio</b><span>Pra acompanhar cada etapa sem precisar voltar nas aulas.</span></div></div>
+      <div class="item"><i>📱</i><div><b>Acesso pelo celular, pra sempre</b><span>Assiste quando e onde der, no seu ritmo.</span></div></div>
+    </div>
     <div class="carousel">
       <div class="carousel-track-wrap">
         <div class="carousel-track">
           <div class="carousel-slide"><figure class="example-doc"><img src="img/exemplo-1.webp" width="620" height="876" loading="lazy" decoding="async" alt="Prompt de Validação de Ideia"><figcaption><span class="ex-tag">Prompt de IA</span><span class="ex-title">Validação de Ideia</span></figcaption></figure></div>
           <div class="carousel-slide"><figure class="example-doc"><img src="img/exemplo-2.webp" width="620" height="876" loading="lazy" decoding="async" alt="Prompt de Criação de Oferta"><figcaption><span class="ex-tag">Prompt de IA</span><span class="ex-title">Criação da Oferta</span></figcaption></figure></div>
-          <div class="carousel-slide"><figure class="example-doc"><img src="img/exemplo-3.webp" width="620" height="876" loading="lazy" decoding="async" alt="Calculadora de Precificação"><figcaption><span class="ex-tag ex-tag-gold">Bônus</span><span class="ex-title">Calculadora de Precificação</span></figcaption></figure></div>
+          <div class="carousel-slide"><figure class="example-doc"><img src="img/exemplo-3.webp" width="620" height="876" loading="lazy" decoding="async" alt="Calculadora de Precificação"><figcaption><span class="ex-tag">Bônus</span><span class="ex-title">Calculadora de Precificação</span></figcaption></figure></div>
         </div>
       </div>
       <button class="carousel-btn carousel-prev" aria-label="Anterior">&#8592;</button>
       <button class="carousel-btn carousel-next" aria-label="Próximo">&#8594;</button>
-      <div class="carousel-dots">
-        <span class="carousel-dot active" data-idx="0"></span><span class="carousel-dot" data-idx="1"></span><span class="carousel-dot" data-idx="2"></span>
-      </div>
+      <div class="carousel-dots"><span class="carousel-dot active"></span><span class="carousel-dot"></span><span class="carousel-dot"></span></div>
     </div>
   </div>
 </section>
 
-<!-- ===================== 7ª SEÇÃO — DEPOIMENTOS ===================== -->
-<section class="testimonials">
+<!-- BÔNUS -->
+<section class="bonus">
   <div class="wrap">
-    <span class="label" style="text-align:center;display:block;">Depoimentos</span>
-    <h2>Quem já passou por aqui não ficou de mãos vazias.</h2>
+    <span class="eyebrow">Bônus inclusos</span>
+    <h2>E pra você ganhar tempo, <em>ainda leva 5 bônus.</em></h2>
+    <div class="blist">
+      <div class="b"><div><strong>Checklist das 24 Horas</strong><span>O próximo passo sempre claro, pra retomar em qualquer intervalo.</span></div><span class="v">R$ 47</span></div>
+      <div class="b"><div><strong>Banco de Títulos que Vendem</strong><span>Modelos prontos pra nomear seu produto e suas chamadas.</span></div><span class="v">R$ 37</span></div>
+      <div class="b"><div><strong>Calculadora de Precificação</strong><span>Descubra o preço do seu produto sem chutar.</span></div><span class="v">R$ 57</span></div>
+      <div class="b"><div><strong>Script do Primeiro Lançamento</strong><span>O roteiro de Stories pra apresentar seu produto no Instagram.</span></div><span class="v">R$ 47</span></div>
+      <div class="b"><div><strong>1001 Ideias de Infoprodutos por Nicho</strong><span>Pra você nunca travar na hora de escolher.</span></div><span class="v">R$ 59</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depo">
+  <div class="wrap">
+    <span class="eyebrow">Quem já passou por aqui</span>
+    <h2>O que as alunas <em>estão dizendo.</em></h2>
+    <figure class="audio"><span class="ex-tag">O áudio que eu recebi</span><img src="img/depo-audio.webp" width="733" height="1438" loading="lazy" decoding="async" alt="Transcrição do áudio de uma aluna"></figure>
+    <p class="maisdepo">E não foi só ela:</p>
     <div class="carousel">
       <div class="carousel-track-wrap">
         <div class="carousel-track">
-          <div class="carousel-slide"><img src="img/depoimento-1.webp" width="620" height="322" loading="lazy" decoding="async" alt="Depoimento 1"></div>
-          <div class="carousel-slide"><img src="img/depoimento-2.webp" width="620" height="115" loading="lazy" decoding="async" alt="Depoimento 2"></div>
-          <div class="carousel-slide"><img src="img/depoimento-3.webp" width="620" height="388" loading="lazy" decoding="async" alt="Depoimento 3"></div>
-          <div class="carousel-slide"><img src="img/depoimento-4.webp" width="620" height="186" loading="lazy" decoding="async" alt="Depoimento 4"></div>
-          <div class="carousel-slide"><img src="img/depoimento-5.webp" width="590" height="325" loading="lazy" decoding="async" alt="Depoimento 5"></div>
+          <div class="carousel-slide"><img src="img/depoimento-1.webp" width="620" height="322" loading="lazy" decoding="async" alt="Depoimento de aluna"></div>
+          <div class="carousel-slide"><img src="img/depoimento-2.webp" width="620" height="115" loading="lazy" decoding="async" alt="Depoimento de aluna"></div>
+          <div class="carousel-slide"><img src="img/depoimento-3.webp" width="620" height="388" loading="lazy" decoding="async" alt="Depoimento de aluna"></div>
+          <div class="carousel-slide"><img src="img/depoimento-4.webp" width="620" height="186" loading="lazy" decoding="async" alt="Depoimento de aluna"></div>
+          <div class="carousel-slide"><img src="img/depo-clarissimo.webp" width="758" height="200" loading="lazy" decoding="async" alt="Depoimento de aluna"></div>
         </div>
       </div>
       <button class="carousel-btn carousel-prev" aria-label="Anterior">&#8592;</button>
       <button class="carousel-btn carousel-next" aria-label="Próximo">&#8594;</button>
-      <div class="carousel-dots">
-        <span class="carousel-dot active" data-idx="0"></span><span class="carousel-dot" data-idx="1"></span><span class="carousel-dot" data-idx="2"></span><span class="carousel-dot" data-idx="3"></span><span class="carousel-dot" data-idx="4"></span>
-      </div>
+      <div class="carousel-dots"><span class="carousel-dot active"></span><span class="carousel-dot"></span><span class="carousel-dot"></span><span class="carousel-dot"></span><span class="carousel-dot"></span></div>
     </div>
   </div>
 </section>
 
-<!-- ===================== 8ª SEÇÃO — GARANTIA ===================== -->
-<section class="guarantee">
+<!-- OFERTA -->
+<section class="oferta" id="oferta">
   <div class="wrap">
-    <div class="guarantee-box">
-      <div class="icon"><img src="img/garantia.webp" width="300" height="300" loading="lazy" decoding="async" alt="Garantia de 7 dias"></div>
-      <h2>Garantia Incondicional de 7 Dias</h2>
-      <p>Se dentro de 7 dias você sentir que não valeu, é só me enviar uma mensagem e eu devolvo 100% do seu dinheiro — sem perguntas e sem julgamento.</p>
-      <blockquote>"Eu só quero que você entre aqui se for pra sair transformada."</blockquote>
+    <div class="box">
+      <span class="selo">Tudo incluso</span>
+      <h3>Do Zero ao Infoproduto em 24h</h3>
+      <div class="preco"><sup>R$</sup>37</div>
+      <p class="pg">pagamento único · acesso imediato e vitalício</p>
+      <ul class="inclui">
+        <li>Método completo em 10 aulas curtas</li>
+        <li>Prompts de IA para cada etapa</li>
+        <li>PDFs de apoio</li>
+        <li class="bn">Checklist das 24 Horas</li>
+        <li class="bn">Banco de Títulos que Vendem</li>
+        <li class="bn">Calculadora de Precificação</li>
+        <li class="bn">Script do Primeiro Lançamento</li>
+        <li class="bn">1001 Ideias de Infoprodutos</li>
+      </ul>
+      <a href="https://pay.hotmart.com/K108356832D?checkoutMode=10" class="btn">Quero começar agora<small>Pagamento seguro pela Hotmart</small></a>
+      <p class="micro">🔒 Garantia de 7 dias: não gostou, recebe 100% de volta</p>
     </div>
+    <p class="pizza">Custa menos que uma pizza de sábado com as crianças, e é o primeiro passo pra ter um produto seu que não depende de você estar presente o tempo todo.</p>
   </div>
 </section>
 
-<!-- ===================== 9ª SEÇÃO — PERGUNTAS FREQUENTES ===================== -->
-<section class="faq">
+<!-- GARANTIA -->
+<section class="garantia">
   <div class="wrap">
-    <span class="label" style="text-align:center;display:block;">Perguntas Frequentes</span>
-    <h2>Ainda tem alguma dúvida?</h2>
-    <div class="faq-list">
-      <details>
-        <summary>Preciso ter experiência para criar um infoproduto?</summary>
-        <p>Não. O curso foi criado exatamente para quem está começando do zero. Você não precisa saber nada de tecnologia, edição ou marketing. O método te guia passo a passo.</p>
-      </details>
-      <details>
-        <summary>Realmente consigo criar tudo em 24 horas?</summary>
-        <p>Sim — desde que você siga o método. As 24 horas podem ser distribuídas ao longo do dia no tempo que você tem disponível. O Checklist das 24h está incluso exatamente para isso.</p>
-      </details>
-      <details>
-        <summary>Em quanto tempo terei acesso ao conteúdo?</summary>
-        <p>O acesso é imediato! Assim que o pagamento for confirmado, você recebe o link por e-mail e já pode começar as suas 24 horas.</p>
-      </details>
-      <details>
-        <summary>Funciona pro meu nicho ou pro que eu já sei?</summary>
-        <p>Sim. O método é aplicável a qualquer área de conhecimento — saúde, beleza, finanças, maternidade, espiritualidade, profissões. Você transforma o que já sabe em um produto digital.</p>
-      </details>
-      <details>
-        <summary>Consigo assistir pelo celular?</summary>
-        <p>Sim. Você acessa de qualquer aparelho — celular, tablet ou computador — quando e onde quiser, no seu ritmo.</p>
-      </details>
-    </div>
-    <div class="faq-cta">
-      <a href="https://pay.hotmart.com/K108356832D?checkoutMode=10" class="btn">Quero começar agora →</a>
-    </div>
+    <img class="selo-img" src="img/selo-garantia.webp" width="400" height="403" loading="lazy" decoding="async" alt="Garantia de 7 dias">
+    <h2>Você tem 7 dias <em>pra decidir com calma.</em></h2>
+    <p>Entra, assiste, testa. Se dentro de 7 dias você sentir que não é pra você, é só me mandar uma mensagem e eu devolvo 100% do seu dinheiro, sem perguntas e sem julgamento.</p>
+    <blockquote>"Eu só quero que você entre aqui se for pra sair transformada."</blockquote>
   </div>
 </section>
 
-<!-- ===================== 10ª SEÇÃO — RODAPÉ ===================== -->
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Perguntas frequentes</span>
+    <h2>Ainda ficou <em>alguma dúvida?</em></h2>
+    <details><summary>Tenho filhos pequenos e quase nenhum tempo livre. Consigo fazer?</summary><p>Consegue. As aulas são curtas e as 24 horas não precisam ser seguidas: você pode usar o turno em que as crianças estão na escola, a hora da soneca ou a noite, e retomar de onde parou. O Checklist das 24 Horas mostra exatamente o próximo passo, pra você não perder tempo.</p></details>
+    <details><summary>Nunca criei nada. Preciso ter experiência?</summary><p>Não. O curso foi feito pra quem está começando do zero. Você não precisa saber nada de tecnologia, edição ou marketing, o método te guia passo a passo e a IA faz a parte mais pesada.</p></details>
+    <details><summary>E se eu não souber o que criar?</summary><p>A primeira etapa do método é justamente escolher e validar a ideia, e você ainda leva o bônus 1001 Ideias de Infoprodutos por Nicho. O produto pode vir do seu serviço, da sua profissão ou da sua experiência de vida, inclusive da maternidade.</p></details>
+    <details><summary>Preciso ter muitos seguidores?</summary><p>Não pra criar. O método te leva até o produto no ar, com oferta e página de vendas prontas. Pra vender você vai precisar divulgar, e o bônus Script do Primeiro Lançamento te ajuda a apresentar o produto nos Stories, mesmo com um perfil pequeno.</p></details>
+    <details><summary>Em quanto tempo recebo o acesso?</summary><p>Na hora. Assim que o pagamento é confirmado você recebe o acesso por e-mail e já pode começar, pelo celular ou pelo computador.</p></details>
+    <details><summary>Quais são as formas de pagamento?</summary><p>Pelo checkout seguro da Hotmart, com as formas de pagamento que aparecem lá. É um pagamento único de R$ 37, sem mensalidade.</p></details>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="wrap">
+    <h2>A sua rotina não vai ganhar mais horas, <em>mas o seu negócio pode ganhar um produto.</em></h2>
+    <p style="margin-bottom:26px">O primeiro passo custa R$ 37 e cabe no próximo intervalo do seu dia.</p>
+    <a href="https://pay.hotmart.com/K108356832D?checkoutMode=10" class="btn">Quero criar o meu produto</a>
+    <p class="micro">Acesso imediato · Garantia de 7 dias</p>
+  </div>
+</section>
+
 <footer>
-  <div class="footer-author">
-    <img src="img/angel.webp" width="620" height="716" loading="lazy" decoding="async" alt="Angel Gomes">
-    <span><strong style="color:#ccc;">Angel Gomes</strong><br>Mentora de infoprodutos · Escritora · Mãe de gêmeos</span>
-  </div>
-  <p>© 2026 Angel Gomes · Todos os direitos reservados.</p>
+  <b>Angel Gomes</b> · Mentora de mães empreendedoras · Escritora · Mãe de gêmeos<br>
+  © 2026 Angel Gomes · Todos os direitos reservados.
 </footer>
 
-<script>
-// Live purchase toast
-const names = ["Mariana S.","Fernanda O.","Juliana C.","Beatriz M.","Camila R.","Larissa P.","Vanessa T.","Priscila A."];
-const times = ["Agora mesmo","Há 2 minutos","Há 5 minutos","Há 8 minutos","Há 12 minutos"];
-function showToast(){
-  const el=document.getElementById('toast');
-  const n=document.getElementById('t-name');
-  const s=document.getElementById('t-sub');
-  n.textContent=names[Math.floor(Math.random()*names.length)];
-  s.textContent=times[Math.floor(Math.random()*times.length)]+' · Brasil';
-  el.style.display='block';
-  setTimeout(()=>el.style.opacity='1',10);
-  setTimeout(()=>{el.style.opacity='0';setTimeout(()=>el.style.display='none',400);},5000);
-}
-
-</script>
+<div class="sticky" id="sticky">
+  <div class="pr">Tudo por<b>R$ 37</b></div>
+  <a href="https://pay.hotmart.com/K108356832D?checkoutMode=10" class="btn">Quero começar agora</a>
+</div>
 
 <script>
-// 15-minute offer countdown (persists per visitor; loops to stay live)
+document.querySelectorAll('.carousel').forEach(function(car){
+  var track=car.querySelector('.carousel-track'),slides=car.querySelectorAll('.carousel-slide'),dots=car.querySelectorAll('.carousel-dot');
+  var total=slides.length,cur=0,timer;
+  function go(i){cur=(i+total)%total;track.style.transform='translateX(-'+(cur*100)+'%)';dots.forEach(function(d,j){d.classList.toggle('active',j===cur)})}
+  function auto(){clearInterval(timer);timer=setInterval(function(){go(cur+1)},5000)}
+  var p=car.querySelector('.carousel-prev'),n=car.querySelector('.carousel-next');
+  if(p)p.onclick=function(){go(cur-1);auto()};
+  if(n)n.onclick=function(){go(cur+1);auto()};
+  dots.forEach(function(d,j){d.onclick=function(){go(j);auto()}});
+  var sx=0;
+  track.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  track.addEventListener('touchend',function(e){var d=sx-e.changedTouches[0].clientX;if(Math.abs(d)>40){go(d>0?cur+1:cur-1);auto()}});
+  auto();
+});
 (function(){
-  var KEY='mp_offer_deadline';
-  var DURATION=15*60*1000;
-  var deadline=parseInt(localStorage.getItem(KEY),10);
-  if(!deadline||isNaN(deadline)){deadline=Date.now()+DURATION;localStorage.setItem(KEY,deadline);}
-  var mm=document.getElementById('timer-min');
-  var ss=document.getElementById('timer-sec');
-  function tick(){
-    var rem=deadline-Date.now();
-    if(rem<=0){deadline=Date.now()+DURATION;localStorage.setItem(KEY,deadline);rem=DURATION;}
-    var m=Math.floor(rem/60000);
-    var s=Math.floor((rem%60000)/1000);
-    if(mm)mm.textContent=String(m).padStart(2,'0');
-    if(ss)ss.textContent=String(s).padStart(2,'0');
-  }
-  tick();
-  setInterval(tick,1000);
+  var s=document.getElementById('sticky'),hero=document.querySelector('.hero'),of=document.getElementById('oferta'),fin=document.querySelector('.final');
+  function vis(el){var r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0}
+  function upd(){var past=hero.getBoundingClientRect().bottom<0;s.classList.toggle('on',past&&!vis(of)&&!vis(fin))}
+  addEventListener('scroll',upd,{passive:true});upd();
 })();
 </script>
-
-<script>
-// Generic carousel (supports multiple instances: examples + testimonials)
-document.querySelectorAll('.carousel').forEach(function(car){
-  var track=car.querySelector('.carousel-track');
-  var slides=car.querySelectorAll('.carousel-slide');
-  var dots=car.querySelectorAll('.carousel-dot');
-  var prev=car.querySelector('.carousel-prev');
-  var next=car.querySelector('.carousel-next');
-  var total=slides.length;
-  var cur=0, autoTimer;
-  function goTo(i){cur=(i+total)%total;track.style.transform='translateX(-'+(cur*100)+'%)';dots.forEach(function(d,j){d.classList.toggle('active',j===cur);});}
-  if(prev)prev.addEventListener('click',function(){goTo(cur-1);resetAuto();});
-  if(next)next.addEventListener('click',function(){goTo(cur+1);resetAuto();});
-  dots.forEach(function(d,j){d.addEventListener('click',function(){goTo(j);resetAuto();});});
-  function resetAuto(){clearInterval(autoTimer);autoTimer=setInterval(function(){goTo(cur+1);},4500);}
-  resetAuto();
-  var sx=0;
-  track.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
-  track.addEventListener('touchend',function(e){var d=sx-e.changedTouches[0].clientX;if(Math.abs(d)>40){goTo(d>0?cur+1:cur-1);resetAuto();}});
-});
-</script>
-
 </body>
 </html>
