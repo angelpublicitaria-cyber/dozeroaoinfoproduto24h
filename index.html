@@ -462,5 +462,54 @@ document.querySelectorAll('.carousel').forEach(function(car){
   addEventListener('scroll',upd,{passive:true});upd();
 })();
 </script>
+<script>
+/* Origem da venda: leva o anuncio que trouxe a visita ate o checkout da Hotmart (src e sck) */
+(function(){
+  function limpa(v){
+    if(!v) return '';
+    v = decodeURIComponent(String(v).replace(/\+/g,' ')).replace(/\s*\|\s*\d{6,}\s*$/,'');
+    v = v.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    return v.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-+|-+$/g,'').toLowerCase().slice(0,60);
+  }
+  var q = new URLSearchParams(location.search), KEY='dzi_origem', origem=null;
+  var anuncio = limpa(q.get('utm_content')), campanha = limpa(q.get('utm_campaign'));
+  var fonte = limpa(q.get('utm_source'));
+  if(anuncio || campanha || fonte){
+    origem = {src: anuncio || campanha || fonte, sck: (fonte||'meta') + (campanha ? '_' + campanha : '')};
+  } else if(q.get('fbclid')){
+    origem = {src:'meta-anuncio', sck:'meta'};
+  }
+  try{
+    if(origem){ localStorage.setItem(KEY, JSON.stringify({o:origem, t:Date.now()})); }
+    else {
+      var g = JSON.parse(localStorage.getItem(KEY)||'null');
+      if(g && Date.now()-g.t < 7*864e5) origem = g.o;
+    }
+  }catch(e){}
+  if(!origem){
+    var r = document.referrer || '';
+    if(/instagram\./i.test(r)) origem = {src:'instagram-organico', sck:'instagram'};
+    else if(/facebook\.|fb\.me/i.test(r)) origem = {src:'facebook-organico', sck:'facebook'};
+    else if(r && r.indexOf(location.host) < 0) origem = {src:'outro-site', sck:'referencia'};
+    else origem = {src:'direto-ou-bio', sck:'direto'};
+  }
+  function marca(a){
+    try{
+      var u = new URL(a.href);
+      if(u.hostname.indexOf('pay.hotmart.com') < 0) return;
+      u.searchParams.set('src', origem.src);
+      u.searchParams.set('sck', origem.sck.slice(0,60));
+      a.href = u.toString();
+    }catch(e){}
+  }
+  function todos(){ document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(marca); }
+  document.addEventListener('DOMContentLoaded', todos);
+  window.addEventListener('load', function(){ todos(); setTimeout(todos, 1500); });
+  document.addEventListener('click', function(ev){
+    var a = ev.target.closest && ev.target.closest('a[href*="pay.hotmart.com"]');
+    if(a) marca(a);
+  }, true);
+})();
+</script>
 </body>
 </html>
